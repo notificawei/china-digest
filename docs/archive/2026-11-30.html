@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Intelligence Digest · 2026-11-30</title>
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Georgia", "Times New Roman", "宋体", serif;
+  background: #ffffff;
+  color: #121212;
+  line-height: 1.6;
+}
+.page-wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+.masthead {
+  text-align: center;
+  padding: 1.4rem 0 0;
+  margin-bottom: 2rem;
+}
+.masthead-rules {
+  border-top: 3px solid #121212;
+  border-bottom: 1px solid #121212;
+  padding: 1rem 0 0.8rem;
+}
+.masthead h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-family: "Georgia", serif;
+  line-height: 1.15;
+}
+.masthead .nav {
+  margin-top: 0.65rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6f6f6f;
+}
+.masthead .nav a {
+  color: #6f6f6f;
+  text-decoration: none;
+  margin: 0 0.7rem;
+}
+.masthead .nav a:hover { color: #121212; }
+.masthead .nav .active { color: #121212; font-weight: 700; margin: 0 0.7rem; }
+.masthead .nav .sep { color: #ccc; }
+.masthead .meta {
+  font-size: 0.68rem;
+  color: #6f6f6f;
+  margin-top: 0.55rem;
+  padding-bottom: 0.6rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.masthead-bottom-rule { border-top: 1px solid #121212; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  align-items: start;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+.columns > div {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  padding: 0 2rem;
+  border-right: 1px solid #e2e2e2;
+}
+.columns > div:first-child { padding-left: 0; }
+.columns > div:last-child { border-right: none; padding-right: 0; }
+@media (max-width: 960px) {
+  .columns { grid-template-columns: repeat(2, 1fr); }
+  .columns > div:nth-child(2) { border-right: none; padding-right: 0; }
+  .columns > div:nth-child(3) { padding-left: 0; border-right: none; border-top: 1px solid #e2e2e2; padding-top: 1.5rem; margin-top: 0.5rem; }
+}
+@media (max-width: 600px) {
+  .columns { grid-template-columns: 1fr; }
+  .columns > div { border-right: none; padding: 0; border-top: 1px solid #e2e2e2; padding-top: 1.2rem; margin-top: 0.5rem; }
+  .columns > div:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+}
+.section { margin-bottom: 2.5rem; }
+.section-header {
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #121212;
+}
+.section-header h2 {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #121212;
+}
+.section-header .en-label {
+  display: inline;
+  font-size: 0.62rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #999;
+  font-weight: 400;
+  margin-left: 0.4rem;
+}
+.col-highlight .section-header { border-bottom-color: #d0021b; }
+.col-highlight .section-header h2 { color: #d0021b; }
+.entry { border-bottom: 1px solid #e2e2e2; padding: 0.85rem 0; }
+.entry:last-child { border-bottom: none; }
+.entry-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #121212;
+  margin-bottom: 0.2rem;
+  font-family: "Georgia", serif;
+  line-height: 1.35;
+}
+.entry-title a { color: inherit; text-decoration: none; }
+.entry-title a:hover { text-decoration: underline; }
+.entry-summary {
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 1.6;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin-top: 0.2rem;
+}
+.entry-meta {
+  font-size: 0.67rem;
+  color: #6f6f6f;
+  margin-top: 0.35rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.entry-source-tag {
+  font-weight: 700;
+  color: #6f6f6f;
+  margin-right: 0.3rem;
+}
+.entry-source-tag::after { content: " ·"; font-weight: 400; }
+.no-articles {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+  padding: 0.5rem 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.footer {
+  text-align: center;
+  font-size: 0.67rem;
+  color: #bbb;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.search-bar {
+  padding: 0.7rem 0 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid #e2e2e2;
+  margin-bottom: 0.5rem;
+}
+.search-bar input {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  outline: none;
+  color: #121212;
+}
+.search-bar input:focus { border-color: #121212; }
+.entry.search-hidden { display: none; }
+.section.search-all-hidden { display: none; }
+
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="masthead">
+    <div class="masthead-rules">
+      <h1>China Intelligence Digest</h1>
+      <div class="nav">
+        <span class="active">China</span>
+        <span class="sep">/</span>
+        <a href="/china-digest/dprk/">North Korea</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/russia/">Russia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/sea/">Southeast Asia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/global-south/">Global South</a>
+      </div>
+      <div class="meta">2026-11-30 &nbsp;·&nbsp; Auto-generated</div>
+    </div>
+    <div class="masthead-bottom-rule"></div>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search articles…" autocomplete="off">
+  </div>
+  <div class="columns">
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>外媒报道 <span class="en-label">International Press</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759" target="_blank">Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips</a></div>
+      <div class="entry-summary">Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing…</div>
+      <div class="entry-meta"><span class="entry-source-tag">NBC News</span>2026-11-29 15:50</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park" target="_blank">Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park</a></div>
+      <div class="entry-summary">A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 14:31</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime" target="_blank">Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime</a></div>
+      <div class="entry-summary">Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 14:18</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376195/police-remove-suspected-card-skimming-device-mini-camera-hsbc-atm" target="_blank">Probe launched after police remove card reader, mini-camera from HSBC ATM</a></div>
+      <div class="entry-summary">Police have launched an investigation after removing a card-reading device and a miniature camera found on an HSBC automated teller machine in Hong Kong. HSBC staff discovered the devices on Sunday afternoon at the HSBC…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 13:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376192/hong-kong-makes-central-asia-tourism-push-direct-flights-and-travel-deals" target="_blank">Hong Kong makes Central Asia tourism push with direct flights and travel deals</a></div>
+      <div class="entry-summary">The Hong Kong Tourism Board and local travel trade representatives have concluded a mission to Uzbekistan and Kazakhstan to explore partnerships and attract Central Asian visitors to the city, aided by new direct flight…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 11:54</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi" target="_blank">Welding sparks blamed for Hong Kong warehouse fire near Tsing Yi oil depots</a></div>
+      <div class="entry-summary">A large blaze that broke out at a tin-sheet warehouse near oil depots in Hong Kong’s Tsing Yi district was allegedly caused by welding sparks that ignited cardboard boxes and other nearby items, the South China Morning…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 10:49</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376182/paul-chan-backs-closer-ties-uk-netherlands-innovation-and-technology" target="_blank">Paul Chan backs closer ties with UK, Netherlands on innovation and technology</a></div>
+      <div class="entry-summary">Hong Kong, the United Kingdom and the Netherlands share similar approaches to building their innovation and technology (I&amp;T) sectors and have ample room to work together, Financial Secretary Paul Chan Mo-po has said…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 09:20</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376177/2-taken-hospital-after-bee-stings-hong-kong-trail-race" target="_blank">2 taken to hospital after bee stings at Hong Kong trail race</a></div>
+      <div class="entry-summary">Two runners have been taken to hospital after being stung by insects during a trail race in Hong Kong’s Sai Kung district. Authorities received a report at about 10am on Sunday that a teen and a 38-year-old man had felt…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 07:40</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/sport/hong-kong/article/3376166/hong-kongs-sarah-lee-sleepless-nights-olympic-regrets-and-her-new-life-helping-others" target="_blank">Hong Kong’s Sarah Lee on sleepless nights, Olympic regrets and her new life helping others</a></div>
+      <div class="entry-summary">Little more than three years after retiring from a career that brought gold and glory across the world, decorated track cyclist Sarah Lee Wai-sze is now in the early stages of her second act. Gone are the punishing…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 07:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last" target="_blank">Finance executives are driving Hong Kong’s luxury homes market. Can it last?</a></div>
+      <div class="entry-summary">Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 06:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/transport/article/3376168/ai-could-help-detect-incidents-central-kowloon-bypass-seconds-mable-chan" target="_blank">AI could help detect incidents on Central Kowloon Bypass in seconds: Mable Chan</a></div>
+      <div class="entry-summary">Using artificial intelligence and big data in the Central Kowloon Bypass’s traffic management systems could cut detection and response times for certain incidents from up to a minute to within 10 seconds, Hong Kong’s…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 05:51</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site" target="_blank">Hong Kong to inspect renovation sites after cigarette butts found at fire scene</a></div>
+      <div class="entry-summary">Hong Kong’s labour chief has expressed concern over a fire at a Tuen Mun industrial building on Saturday after numerous cigarette butts were found at the scene, despite a smoking ban on construction sites that took…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 04:53</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents" target="_blank">Prudential, FWD hit by data breaches as Hong Kong vows to bolster cyber defences</a></div>
+      <div class="entry-summary">Insurance firms Prudential and FWD have been hit by data breaches as alarm grows over a wave of cyberattacks in Hong Kong, prompting the government to step up critical infrastructure protection and use AI to review…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 04:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/business/article/3376109/why-did-latest-ura-project-tender-come-least-22-below-market-valuation" target="_blank">Why did the latest URA project tender come in at least 22% below market valuation?</a></div>
+      <div class="entry-summary">The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 02:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/opinion/hong-kong-opinion/article/3375907/pivotal-election-hong-kongs-future" target="_blank">A pivotal election for Hong Kong’s future</a></div>
+      <div class="entry-summary">On November 22, Hong Kong’s Election Committee subsector elections were held for the second time since the electoral reforms of 2021. The voting produced a committee that will play a pivotal role in shaping the city’s…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 01:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1" target="_blank">China’s green energy trading revolution</a></div>
+      <div class="entry-summary">Beijing is building a national market to trade solar and wind power in real time and cut coal consumption</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-11-29 01:16</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/health-environment/article/3376129/how-do-hong-kong-surgeons-avoid-operating-theatre-blunders" target="_blank">How do Hong Kong surgeons avoid operating theatre blunders?</a></div>
+      <div class="entry-summary">Just before performing an operation, Hong Kong surgeon Dr Alan Sihoe Dart-loon always makes a last-minute check of the patient’s medical scans while waiting for the anaesthesia to take effect. “While I have already read…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 01:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/opinion/hong-kong-opinion/article/3375896/hong-kongs-dim-sum-bond-boom-reflects-chinas-growing-yuan-ambitions" target="_blank">Hong Kong’s dim sum bond boom reflects China’s growing yuan ambitions</a></div>
+      <div class="entry-summary">Hong Kong’s bond market has reached a milestone that marks a significant shift. In the first 10 months of the year, offshore yuan-denominated bonds, commonly known as dim sum bonds, accounted for 42 per cent of Hong…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 21:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376155/suspended-lights-plunge-ceiling-hong-kong-estates-clubhouse-playroom" target="_blank">Suspended lights plunge from ceiling of Hong Kong estate’s clubhouse playroom</a></div>
+      <div class="entry-summary">A suspended light installation in a clubhouse playroom in northern Hong Kong plunged to the ground on Saturday afternoon, raising safety concerns among parents and other residents, the South China Morning Post has…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 15:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html" target="_blank">A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election</a></div>
+      <div class="entry-summary">The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-11-28 15:39</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376151/hong-kong-hygiene-authorities-report-staff-police-over-alleged-leave-abuse" target="_blank">Hong Kong hygiene authorities report staff to police over alleged leave abuse</a></div>
+      <div class="entry-summary">Hong Kong’s hygiene authorities have reported several of their officers to police on suspicion of fraudulently obtaining time off from duty after television footage showed staff grocery shopping and working out at a gym…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 14:51</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews" target="_blank">Americans Have More Riding on the Stock Market Than Ever</a></div>
+      <div class="entry-summary">Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-11-28 12:02</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376133/between-europe-and-thailand-can-hong-kong-become-asias-electronic-music-hub" target="_blank">Between Europe and Thailand: can Hong Kong become Asia’s electronic music hub?</a></div>
+      <div class="entry-summary">Hong Kong’s mild winter could give the city a unique opening on the global electronic music calendar, positioned between Europe’s summer festival season and Thailand’s December events, according to industry leaders. The…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 11:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers" target="_blank">Hong Kong construction sector hit by cyberattack affecting 500,000 registered workers</a></div>
+      <div class="entry-summary">Hong Kong’s construction sector has been hit by a cyberattack that may have exposed the personal data of about 85 per cent of its registered workers, adding to a wave of digital breaches across the city. The…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 10:43</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376126/more-lanyard-making-hidden-disabilities-visible-hong-kong-airport" target="_blank">More than a lanyard: making hidden disabilities visible at Hong Kong airport</a></div>
+      <div class="entry-summary">After a 16-hour journey from Belgium, Lisa De Vriese arrived at Hong Kong International Airport exhausted and in pain. The 34-year-old illustrator lives with hypermobility spectrum disorder (HSD), a chronic condition…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 09:34</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376125/teary-eyed-fiancee-brother-firefighter-ho-wai-ho-receive-posthumous-medal" target="_blank">Teary-eyed fiancée, brother of firefighter Ho Wai-ho receive posthumous medal</a></div>
+      <div class="entry-summary">Tears welled up in the eyes of the fiancée of firefighter Ho Wai-ho, who was killed in the city’s deadliest blaze in decades, as she joined his brother on Saturday to accept a posthumous bravery medal from Hong Kong’s…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 08:54</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376121/about-200-evacuated-scaffolding-catches-fire-hong-kong-industrial-building" target="_blank">Lit cigarettes believed to have caused scaffolding fire at Hong Kong industrial building</a></div>
+      <div class="entry-summary">Discarded cigarette butts are believed to have caused a blaze on scaffolding at an industrial building in Hong Kong’s Tuen Mun district, prompting the Labour Department to launch a special enforcement operation…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 07:36</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376114/abby-chois-ex-husband-deflects-blame-he-defends-claim-his-father-killed-her" target="_blank">Abby Choi’s ex-husband deflects blame as he insists his father killed her</a></div>
+      <div class="entry-summary">Slain Hong Kong socialite Abby Choi Tin-fung’s ex-husband has blamed several people in court while defending an account of the killing that the prosecution and two family members also on trial have dismissed as…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 07:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3376120/no-tenders-yet-hong-kongs-first-university-town-education-chief-says" target="_blank">No tenders yet for Hong Kong’s first university town, education chief says</a></div>
+      <div class="entry-summary">Hong Kong universities have yet to apply for sites in the city’s first university town in the Northern Metropolis, but the education chief remains confident the area will attract institutions. Secretary for Education…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 06:57</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376111/european-financial-firms-plan-larger-hong-kong-investment-treasury-chief-says" target="_blank">Hong Kong to speed up procedures for AIIB to set up office, treasury chief says</a></div>
+      <div class="entry-summary">Hong Kong authorities will speed up procedures for the Asian Infrastructure Investment Bank (AIIB) to establish an office locally, with the treasury chief saying its arrival will be conducive to the economic development…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-28 04:08</div>
+    </div>
+  </div>
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>独立记者 Newsletter <span class="en-label">Independent Journalists</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261129-whatsnew-taiwan-eletion-result-at-a-glance/" target="_blank">國民黨慘勝、整體版圖縮水，民進黨拿下10縣市：九合一選舉結果｜Whatsnew</a></div>
+      <div class="entry-summary">藍營守住了北北基桃，民進黨則翻轉台中等五縣市。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-29 04:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261129-taiwan-post-election-analysis/" target="_blank">綠營輸雙北卻贏台中，從數據看一場詮釋空間巨大的選舉</a></div>
+      <div class="entry-summary">台灣選民、特別是一大群游離選民，很可能比很多人想得更加流動。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-29 01:28</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261129-taiwan-puma-shen-election-night-headquarters-live/" target="_blank">沈伯洋開票之夜現場：當歡呼退成沉默與失望</a></div>
+      <div class="entry-summary">對於沈伯洋敗選後的未來，他們有不同的詮釋。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-28 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261129-videonotes-politics-is-imagination/" target="_blank">影音筆記：政治即想像</a></div>
+      <div class="entry-summary">把藍、綠、白——這些地圖上的顏色解壓縮之後，是一個又一個的未來想像。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-28 22:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view" target="_blank">卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察</a></div>
+      <div class="entry-summary">本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view" target="_blank">王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</a></div>
+      <div class="entry-summary">成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view" target="_blank">野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</a></div>
+      <div class="entry-summary">一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view" target="_blank">張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</a></div>
+      <div class="entry-summary">台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261128-whatsnew-taipei-new-taipei-mayoral-eletion-results/" target="_blank">雙北市維持藍天：蔣萬安、李四川當選，沈伯洋：台灣民主仍是贏家｜Whatsnew</a></div>
+      <div class="entry-summary">「今天晚上，台北市民做了最好的決定，台灣的民主，仍然是贏家。」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-28 12:18</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261128-mainland-white-paper-movement-4th-anniversary/" target="_blank">李厚辰：白紙運動／革命四周年：一夜、轉向、一年、四年</a></div>
+      <div class="entry-summary">白紙的勇氣不可能自動帶來中國轉型，四年後，除了扼腕嘆息，我們還願意為了探索付出什麼樣的代價？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261128-taiwan-nine-in-one-elections-reading-guide/" target="_blank">台灣九合一地方選舉開票指南</a></div>
+      <div class="entry-summary">下午4時投票結束，各投票所將改設為開票所並隨即開票。怎樣的投票率對沈伯洋有利？觀察「章魚里」有意義嗎？還有什麼指標值得注意？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261128-taiwan-lo-ta-yu/" target="_blank">懸於半空的羅大佑，出走、置身事外，直至成為熟悉陌生人</a></div>
+      <div class="entry-summary">對岸是吃喝玩樂的溫柔鄉，此地是改頭換面的漂流地，半空中的不上不下，這就是曾經抗議審查的羅大佑無法逃離的困境。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 22:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261127-photo-album-taiwan-nine-in-one-election/" target="_blank">影像：台灣選前之夜</a></div>
+      <div class="entry-summary">沈伯洋取消「市民之夜」，距離開票不到24小時，「洋流」能否在台北改寫民進黨20年失落？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 15:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261127-weekly/" target="_blank">這一週，不漏讀：選前之夜</a></div>
+      <div class="entry-summary">今天是星期五，11月27日，歡迎來端周報。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 12:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/2612-membership-event-ai-industry/" target="_blank">【線上端小聚｜會員特別場】黃仁勳離開的 11 天：風暴背後誰在決定 AI 產業的走向？</a></div>
+      <div class="entry-summary">黃仁勳下野又復返，這場風波暴露了 AI 產業的哪些隱憂？期中選舉後，華府的 AI 監管與晶片管制將如何轉向？支撐 AI 熱潮的循環融資藏著哪些風險？開源 AI 又有多少發展空間？端小聚帶你看懂，也分享那些還沒寫進報導裡的觀察。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-27 04:40</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261127-taiwan-why-hualien-fengbin-is-blue/" target="_blank">台灣選舉漫遊錄：在花蓮豐濱問「為什麼原鄉那麼藍？」</a></div>
+      <div class="entry-summary">「我一直都是被統治的角色，那我幹嘛在乎被誰統治？」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-26 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261127-round-table-europe-protests-beyond-riots/" target="_blank">端對談｜重看歐洲抗議浪潮：「打砸搶」之外，華語世界忽略了什麼？</a></div>
+      <div class="entry-summary">我們一方面嚮往民主社會的自由，一方面又對失序和不可預測的衝突感到不適。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-26 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261127-notes-from-eic-can-ai-replace-us/" target="_blank">「請問總編」：AI時代會擔心記者工作被替代嗎？</a></div>
+      <div class="entry-summary">我們不是死定了的一群，但前提是我們能強得足以下出妙手。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-26 22:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-iwp-cate-dicharry" target="_blank">連明偉／當文學不再是國家利益──愛荷華國際寫作計畫的轉身</a></div>
+      <div class="entry-summary">「我們必須深刻地重新思考，『互相理解』的真正定義是什麼。」作家連明偉今年獲邀參與愛荷華國際寫作計畫（IWP），他訪談新任總監迪查里（Cate Dicharry），透過提問，看見國際寫作計畫在時空變換與經費縮減下，新的時代座標與可能性。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-26 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261126-whatsnew-hongkong-wang-fuk-court-1year-memorial/" target="_blank">民間悼念宏福苑大火一年：遺屬痛哭，市民為避官方收花而流動獻花｜Whatsnew</a></div>
+      <div class="entry-summary">儘管政府在廣福休憩處劃有黃線，今夜，香港市民仍聚在一起悼念。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-11-26 12:28</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/podcast-2026-11-26" target="_blank">從社宅多元取得，到家庭支持體系，解讀六都市長候選人「生養住育」政見，誰能讓我「安居樂業」？</a></div>
+      <div class="entry-summary">2026九合一選舉將至，本集從居住與育兒政策的倡議經驗出發，檢視六都市長候選人的政策想像與決心，也提出選民可使用的政見檢視方法，在投票前一起比較候選人政見，也在投票日後持續監督當選人承諾。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-25 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-bong-joon-ho" target="_blank">許景雅／回望站在光化門前單人示威的奉俊昊：從抵抗到走進好萊塢，他與韓國電影的30年</a></div>
+      <div class="entry-summary">奉俊昊以獨特的作者印記搭著韓國電影的產業化，將資本主義批判拍成賣座電影，近年更進入好萊塢大型科幻製作體制。韓國影評如何評價他的作品？他的作品批判性及商業可能，又與韓國近代電影發展有哪些關聯？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-25 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policy-review-resilience-enhancement" target="_blank">【都市韌性與產業政策篇】屋頂光電成共識、災防調適政見空泛，應重視極端氣候下的風險治理與產業升級</a></div>
+      <div class="entry-summary">在能源韌性上，有4都候選人都提到屋頂光電，並注意到簡化流程與協調機制的重要性，但在強化城市面對極端氣候的韌性上，NGO指出多數候選人不具調適觀點，政見出乎意外的空泛。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-24 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policies-introduction" target="_blank">【總論篇】檢視六都市長候選人政見：擴大公共服務，誰能做到制度和效率改革？</a></div>
+      <div class="entry-summary">面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-24 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-municipality-mayor-candidates-policy-review-transportation" target="_blank">【交安與綠運輸篇】人本交通有概念卻未進化，藍營談跨縣市路網、綠營著重綠色通勤</a></div>
+      <div class="entry-summary">經過多年行人地獄議題發酵，六都市長候選人的人本交通政策概念基礎完整，但放在未來4年藍圖便不夠深入。另外，蔣萬安競選團隊在回應《報導者》時，首次提出「北臺灣科技廊帶區域快線」構想⋯⋯</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-24 16:00</div>
+    </div>
+  </div>
+
+  <div class="section col-highlight">
+    <div class="section-header">
+      <h2>🔥 重点议题 <span class="en-label">Consumer · Society · Culture · AI</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last" target="_blank">Finance executives are driving Hong Kong’s luxury homes market. Can it last?</a></div>
+      <div class="entry-summary">Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 06:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/transport/article/3376168/ai-could-help-detect-incidents-central-kowloon-bypass-seconds-mable-chan" target="_blank">AI could help detect incidents on Central Kowloon Bypass in seconds: Mable Chan</a></div>
+      <div class="entry-summary">Using artificial intelligence and big data in the Central Kowloon Bypass’s traffic management systems could cut detection and response times for certain incidents from up to a minute to within 10 seconds, Hong Kong’s…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 05:51</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site" target="_blank">Hong Kong to inspect renovation sites after cigarette butts found at fire scene</a></div>
+      <div class="entry-summary">Hong Kong’s labour chief has expressed concern over a fire at a Tuen Mun industrial building on Saturday after numerous cigarette butts were found at the scene, despite a smoking ban on construction sites that took…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-11-29 04:53</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1" target="_blank">China’s green energy trading revolution</a></div>
+      <div class="entry-summary">Beijing is building a national market to trade solar and wind power in real time and cut coal consumption</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-11-29 01:16</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_worldnews" target="_blank">Americans Have More Riding on the Stock Market Than Ever</a></div>
+      <div class="entry-summary">Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-11-28 12:02</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews" target="_blank">Inside China’s $4 Billion Secondhand Luxury Boom</a></div>
+      <div class="entry-summary">Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-11-27 17:12</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/0285a2eb-5312-443d-bd60-b094af9575b1?syn-25a6b1a6=1" target="_blank">Hong Kong seeks to lure sovereign wealth funds with tax breaks</a></div>
+      <div class="entry-summary">Move comes after some global investors pulled out or scaled back teams in Asian financial hub</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-11-27 06:47</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html" target="_blank">China’s factories are growing profits again, but the AI boom is picking the winners</a></div>
+      <div class="entry-summary">China&#x27;s economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag.</div>
+      <div class="entry-meta"><span class="entry-source-tag">CNBC</span>2026-11-27 06:09</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/5a8b6b3c-c293-4f38-9f14-f5cc6cf98a34?syn-25a6b1a6=1" target="_blank">China’s super-rich have a new obsession: million-dollar fish</a></div>
+      <div class="entry-summary">Collectors are spending fortunes on koi, but an economic slowdown and Beijing’s crackdown on conspicuous wealth are threatening the market</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-11-27 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html" target="_blank">Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say</a></div>
+      <div class="entry-summary">A new BIS rule was intended to close &quot;loopholes,&quot; U.S. Trade Representative Jamieson Greer told CNBC&#x27;s &quot;Squawk Box&quot; on Wednesday.</div>
+      <div class="entry-meta"><span class="entry-source-tag">CNBC</span>2026-11-26 17:04</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/11/26/business/china-women-spending-entertainment.html" target="_blank">In China, the ‘Female Gaze’ Is Driving a New Entertainment Boom</a></div>
+      <div class="entry-summary">From male dancers to handsome hiking companions, a thriving entertainment industry is catering to female fantasies and testing the limits of Beijing’s tolerance.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-11-26 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team" target="_blank">Shanghai’s boss is purged from Xi Jinping’s top team</a></div>
+      <div class="entry-summary">Chen Jining is the latest in a string of high-profile removals</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-11-24 18:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&amp;at_campaign=rss" target="_blank">What Jensen Huang&#x27;s return teaches China&#x27;s Xi about Trump</a></div>
+      <div class="entry-summary">Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-11-24 07:26</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/11/01/hit-podcasts-reveal-the-angst-of-chinas-youth" target="_blank">Hit podcasts reveal the angst of China’s youth</a></div>
+      <div class="entry-summary">The government is getting twitchy about their growing popularity</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-11-01 10:35</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/10/26/chinas-most-successful-astroturf-operation-grassroots-football" target="_blank">China’s most successful Astroturf operation: grassroots football</a></div>
+      <div class="entry-summary">Provincial leagues spur spending and a hometown renaissance</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-10-26 15:24</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.sixthtone.com/news/1019334/Chinese American Fields Medalist Calls for Math Collaboration in AI Age" target="_blank">Chinese American Fields Medalist Calls for Math Collaboration in AI Age</a></div>
+      <div class="entry-summary">At the inauguration of the first pan-Asian organization for math research and collaboration, 1982 Fields Medalist Shing-Tung Yau offered an optimistic take on AI’s role in the discipline.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Sixth Tone</span></div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.sixthtone.com/news/1019324/Farmers’ Markets for the Masses: The Key to China’s Vibrant Local Food Culture" target="_blank">Farmers’ Markets for the Masses: The Key to China’s Vibrant Local Food Culture</a></div>
+      <div class="entry-summary">China’s consumers will have to ‘vote with their mouths’ to preserve the country’s local food markets, which are the unsung heroes of affordable fresh food supply chains, scholar says.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Sixth Tone</span></div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.sixthtone.com/news/1019331/Phones Banned, Chinese Students Turn to Paper Short Dramas" target="_blank">Phones Banned, Chinese Students Turn to Paper Short Dramas</a></div>
+      <div class="entry-summary">Tightening restrictions on cell phone use in schools see China’s students turn to buying and reading “paper short dramas” for their short-drama fix.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Sixth Tone</span></div>
+    </div>
+  </div>
+  </div>
+  <div class="footer">
+    本文件由脚本自动生成 · 内容来自各媒体 RSS · 仅供参考
+  </div>
+</div>
+<script>
+(function(){
+  var inp = document.getElementById('search-input');
+  if (!inp) return;
+  inp.addEventListener('input', function() {
+    var q = this.value.trim().toLowerCase();
+    document.querySelectorAll('.entry').forEach(function(e) {
+      var match = !q || e.textContent.toLowerCase().indexOf(q) !== -1;
+      e.classList.toggle('search-hidden', !match);
+    });
+    document.querySelectorAll('.section').forEach(function(s) {
+      var visible = s.querySelectorAll('.entry:not(.search-hidden)').length;
+      s.classList.toggle('search-all-hidden', q.length > 0 && visible === 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
