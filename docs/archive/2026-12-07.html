@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Intelligence Digest · 2026-12-07</title>
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Georgia", "Times New Roman", "宋体", serif;
+  background: #ffffff;
+  color: #121212;
+  line-height: 1.6;
+}
+.page-wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+.masthead {
+  text-align: center;
+  padding: 1.4rem 0 0;
+  margin-bottom: 2rem;
+}
+.masthead-rules {
+  border-top: 3px solid #121212;
+  border-bottom: 1px solid #121212;
+  padding: 1rem 0 0.8rem;
+}
+.masthead h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-family: "Georgia", serif;
+  line-height: 1.15;
+}
+.masthead .nav {
+  margin-top: 0.65rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6f6f6f;
+}
+.masthead .nav a {
+  color: #6f6f6f;
+  text-decoration: none;
+  margin: 0 0.7rem;
+}
+.masthead .nav a:hover { color: #121212; }
+.masthead .nav .active { color: #121212; font-weight: 700; margin: 0 0.7rem; }
+.masthead .nav .sep { color: #ccc; }
+.masthead .meta {
+  font-size: 0.68rem;
+  color: #6f6f6f;
+  margin-top: 0.55rem;
+  padding-bottom: 0.6rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.masthead-bottom-rule { border-top: 1px solid #121212; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  align-items: start;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+.columns > div {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  padding: 0 2rem;
+  border-right: 1px solid #e2e2e2;
+}
+.columns > div:first-child { padding-left: 0; }
+.columns > div:last-child { border-right: none; padding-right: 0; }
+@media (max-width: 960px) {
+  .columns { grid-template-columns: repeat(2, 1fr); }
+  .columns > div:nth-child(2) { border-right: none; padding-right: 0; }
+  .columns > div:nth-child(3) { padding-left: 0; border-right: none; border-top: 1px solid #e2e2e2; padding-top: 1.5rem; margin-top: 0.5rem; }
+}
+@media (max-width: 600px) {
+  .columns { grid-template-columns: 1fr; }
+  .columns > div { border-right: none; padding: 0; border-top: 1px solid #e2e2e2; padding-top: 1.2rem; margin-top: 0.5rem; }
+  .columns > div:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+}
+.section { margin-bottom: 2.5rem; }
+.section-header {
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #121212;
+}
+.section-header h2 {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #121212;
+}
+.section-header .en-label {
+  display: inline;
+  font-size: 0.62rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #999;
+  font-weight: 400;
+  margin-left: 0.4rem;
+}
+.col-highlight .section-header { border-bottom-color: #d0021b; }
+.col-highlight .section-header h2 { color: #d0021b; }
+.entry { border-bottom: 1px solid #e2e2e2; padding: 0.85rem 0; }
+.entry:last-child { border-bottom: none; }
+.entry-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #121212;
+  margin-bottom: 0.2rem;
+  font-family: "Georgia", serif;
+  line-height: 1.35;
+}
+.entry-title a { color: inherit; text-decoration: none; }
+.entry-title a:hover { text-decoration: underline; }
+.entry-summary {
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 1.6;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin-top: 0.2rem;
+}
+.entry-meta {
+  font-size: 0.67rem;
+  color: #6f6f6f;
+  margin-top: 0.35rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.entry-source-tag {
+  font-weight: 700;
+  color: #6f6f6f;
+  margin-right: 0.3rem;
+}
+.entry-source-tag::after { content: " ·"; font-weight: 400; }
+.no-articles {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+  padding: 0.5rem 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.footer {
+  text-align: center;
+  font-size: 0.67rem;
+  color: #bbb;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.search-bar {
+  padding: 0.7rem 0 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid #e2e2e2;
+  margin-bottom: 0.5rem;
+}
+.search-bar input {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  outline: none;
+  color: #121212;
+}
+.search-bar input:focus { border-color: #121212; }
+.entry.search-hidden { display: none; }
+.section.search-all-hidden { display: none; }
+
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="masthead">
+    <div class="masthead-rules">
+      <h1>China Intelligence Digest</h1>
+      <div class="nav">
+        <span class="active">China</span>
+        <span class="sep">/</span>
+        <a href="/china-digest/dprk/">North Korea</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/russia/">Russia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/sea/">Southeast Asia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/global-south/">Global South</a>
+      </div>
+      <div class="meta">2026-12-07 &nbsp;·&nbsp; Auto-generated</div>
+    </div>
+    <div class="masthead-bottom-rule"></div>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search articles…" autocomplete="off">
+  </div>
+  <div class="columns">
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>外媒报道 <span class="en-label">International Press</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased" target="_blank">Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’</a></div>
+      <div class="entry-summary">Hong Kong has slammed a joint statement on human rights in China issued by the United States and 12 other countries accusing the city of “harsh sentences” on activists, saying it contained “untrue and biased”…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 17:09</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377031/12-injured-after-minibus-and-car-collide-hong-kongs-san-tin" target="_blank">12 injured after minibus and car collide in Hong Kong’s San Tin</a></div>
+      <div class="entry-summary">At least 12 people were injured on Sunday afternoon when a minibus collided with a private car at a roundabout in Hong Kong’s San Tin before veering into roadside bushes. Video footage circulating online showed the…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 12:16</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377022/falling-office-and-shop-vacancies-signal-improving-hong-kong-economy-paul-chan-says" target="_blank">Falling office and shop vacancies signal improving Hong Kong economy, Paul Chan says</a></div>
+      <div class="entry-summary">Falling vacancy rates for prime offices and street shops in major retail districts over recent months point to an improving business environment and economy in Hong Kong, the finance chief has said. Financial Secretary…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 10:39</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3377021/hiker-65-dies-after-collapsing-hong-kongs-wilson-trail" target="_blank">Hiker, 62, dies after collapsing on Hong Kong’s Wilson Trail</a></div>
+      <div class="entry-summary">A 62-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 10:22</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html" target="_blank">Do Chinese Citizens Have to Tell All to the Communist Party?</a></div>
+      <div class="entry-summary">The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-06 08:05</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity" target="_blank">Standard Chartered suspends online services in Hong Kong to improve cybersecurity</a></div>
+      <div class="entry-summary">Standard Chartered Bank Hong Kong has temporarily suspended its online banking services on Sunday to “implement additional security measures”, without specifying when the platform will resume. The suspension was…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 07:49</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377008/2-hsbc-clients-hong-kong-report-losing-money-through-uk-atm-withdrawals" target="_blank">2 HSBC clients in Hong Kong report losing money through UK ATM withdrawals</a></div>
+      <div class="entry-summary">HSBC Hong Kong will investigate unauthorised ATM withdrawals in Britain after two customers in the city reported losing money, with the bank’s security system blocking subsequent withdrawal attempts. The two victims…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 06:23</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans" target="_blank">Manulife, Hong Kong Baptist Hospital hit amid wave of AI cyberattacks in city</a></div>
+      <div class="entry-summary">Data breaches at insurer Manulife’s Hong Kong arm and Hong Kong Baptist Hospital have heightened cybersecurity concerns in the city, where about 300 private institutions have sought government help with emergency checks…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 06:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3377005/more-checks-union-related-leave-planned-after-skiving-civil-servants-exposed" target="_blank">More checks on union-related leave planned after skiving civil servants exposed</a></div>
+      <div class="entry-summary">Hong Kong’s hygiene authorities will tighten checks on union leave after 13 hawker control officers were arrested for allegedly using the time off to dine out and run personal errands. Albert Yuen Yuk-kin, the director…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 05:41</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/health-environment/article/3376939/kids-will-be-kids-can-hong-kongs-lonely-goatherd-avoid-trouble-and-survive" target="_blank">Kids will be kids but can Hong Kong’s lonely goatherd avoid trouble and survive?</a></div>
+      <div class="entry-summary">On a sun-drenched November afternoon, a herd of black-and-white goats streamed through a wire mesh gate in Lo Wu to forage among nearby weeds and grass, a site they had called home for less than a week. Dressed in a…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 04:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/transport/article/3376999/hongkongers-hail-faster-rides-last-section-central-kowloon-bypass-opens" target="_blank">Hongkongers hail faster rides as last section of Central Kowloon Bypass opens</a></div>
+      <div class="entry-summary">The final section of Hong Kong’s Central Kowloon Bypass opened on Sunday, with residents praising faster and more convenient journeys between Tseung Kwan O and Kowloon amid smooth traffic on its first day of operation.…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 03:02</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/opinion/hong-kong-opinion/article/3376734/true-test-kai-tak-sports-park-whether-it-serves-regular-hongkongers" target="_blank">True test of Kai Tak Sports Park is whether it serves regular Hongkongers</a></div>
+      <div class="entry-summary">Few cities can say they built a world-class stage and filled it within a season. Hong Kong can. Kai Tak Sports Park drew more than seven million visitors in its first year; in its first 18 months, it hosted more than…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 01:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3376989/full-circle-woman-born-hong-kong-ferry-reunites-man-who-delivered-her" target="_blank">‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her</a></div>
+      <div class="entry-summary">On the afternoon of July 5, 1993, a baby girl drew her first breath in the most unlikely of places – aboard a ferry crossing Hong Kong waters from Discovery Bay to Central. It was meant to be a race against time. The…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 01:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html" target="_blank">China Tested a Space-Based Weapon, U.S. Official Says</a></div>
+      <div class="entry-summary">Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-06 00:43</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376990/hong-kong-police-arrest-2-over-flat-rental-scam-targeting-mainland-chinese-students" target="_blank">Hong Kong police arrest 2 over flat rental scam targeting mainland Chinese students</a></div>
+      <div class="entry-summary">Hong Kong police have arrested two women and dismantled an alleged syndicate that targeted mainland Chinese students through a series of rental scams involving losses of HK$150,000 (US$19,230). Police on Saturday said…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 15:33</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city" target="_blank">Hong Kong to expand initiatives to attract international students, talent to city</a></div>
+      <div class="entry-summary">Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research,…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 14:37</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376981/man-27-held-after-hong-kong-customs-seizes-suspected-drugs-worth-hk5-million" target="_blank">Man, 27, held after Hong Kong customs seizes suspected drugs worth HK$5 million</a></div>
+      <div class="entry-summary">Hong Kong customs has uncovered an alleged drug manufacturing centre and arrested a 27-year-old man in connection with HK$5 million (US$640,000) in suspected drugs seized during an operation in Yuen Long. The Customs…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 11:27</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/health-environment/article/3376980/cold-front-cool-hong-kong-17-degrees-celsius-after-unusually-warm-spell" target="_blank">Cold front to cool Hong Kong to 17 degrees Celsius after unusually warm spell</a></div>
+      <div class="entry-summary">Hong Kong is set for a cold front that will bring temperatures down to 17 degrees Celsius (63 Fahrenheit) after an unusually hot start to December, with patchy rain in the middle and latter parts of next week, the…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 11:13</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers" target="_blank">‘Justice finally served’: Abby Choi’s close friend hails murderers’ life sentences</a></div>
+      <div class="entry-summary">A close friend of Hong Kong socialite Abby Choi Tin-fung has said she is relieved to see justice finally served for the model’s murder, adding that she hopes the convicted trio “enjoy” their time in prison for their…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 11:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html" target="_blank">Sympathy and Indignation in China After Huang’s Grilling in Congress</a></div>
+      <div class="entry-summary">Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-05 09:55</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376974/put-sentiment-heart-wang-fuk-court-compulsory-purchases-bar-chief-says" target="_blank">Put sentiment at the heart of Wang Fuk Court compulsory purchases, Bar chief says</a></div>
+      <div class="entry-summary">The head of the Hong Kong Bar Association has urged the government to consider the feelings of homeowners if it resorts to legal means to acquire flats at fire-ravaged Wang Fuk Court from those who refuse to sell their…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 09:33</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376972/hong-kong-sports-dispute-resolution-scheme-resolves-4-cases-handles-over-10-more" target="_blank">Hong Kong eyes bigger role in global sports disputes after resolving 4 cases</a></div>
+      <div class="entry-summary">Hong Kong’s bid to become a hub for sports dispute resolution has made steady progress, with four cases resolved and more than 10 others being handled since the launch of a pilot scheme in February, according to the…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 08:36</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376971/woman-swindled-out-almost-hk2m-fake-tenant-romance-investment-scam" target="_blank">Woman swindled out of almost HK$2m by fake tenant in romance investment scam</a></div>
+      <div class="entry-summary">A 58-year-old Hong Kong woman has been swindled out of nearly HK$2 million (US$255,300) in a love scam by a fraudster who posed as a prospective tenant and then as an investment expert. Police warned on Saturday that a…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 08:21</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3376970/year-how-schools-are-helping-struggling-pupils-cope-trauma-tai-po-fire" target="_blank">A year on, how schools are helping struggling pupils cope with trauma of Tai Po fire</a></div>
+      <div class="entry-summary">For months after the deadly fire at Hong Kong’s Wang Fuk Court, nine-year-old survivor Bebe Suen* avoided looking at the estate and shunned any mention of the fire. It took a full year of counselling and community…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 08:17</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html" target="_blank">China has the world’s highest carbon emissions. It’s also the world&#x27;s biggest exporter of green technology — by miles</a></div>
+      <div class="entry-summary">China’s vast carbon emissions and its enormous push into green technology paint a complex picture.</div>
+      <div class="entry-meta"><span class="entry-source-tag">CNBC</span>2026-12-05 06:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/sport/hong-kong/article/3376958/record-backing-sports-events-hong-kong-not-diluting-quality-says-m-mark-chief" target="_blank">Record backing for sports events in Hong Kong not diluting quality, M Mark chief says</a></div>
+      <div class="entry-summary">The man tasked with deciding which sport promoters in Hong Kong receive funding has denied there is a “quantity over quality” issue, despite supporting a record 26 different events this year. While that number was just…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools" target="_blank">Should AI critique writing and check uniforms in Hong Kong schools?</a></div>
+      <div class="entry-summary">A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam weaknesses, help students draft homework critically and even check uniforms. The initiatives are…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 04:26</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash" target="_blank">3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash</a></div>
+      <div class="entry-summary">Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer. The force said it received a report on…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 04:23</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked" target="_blank">Seller on dark web lists data on 110,000 at Hong Kong accounting body for US$300</a></div>
+      <div class="entry-summary">Personal data of 110,000 people linked to Hong Kong’s accounting industry body has been stolen and put up for sale on the dark web for as little as US$300, with administrator access to a local university’s system also…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 04:06</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive" target="_blank">Hong Kong governor Sir Edward Youde dies in Beijing in 1986 – SCMP archive</a></div>
+      <div class="entry-summary">This article was first published on December 5, 1986. Governor dead Sir Edward Youde dies in his sleep by Michael Chugani The Governor of Hongkong, Sir Edward Youde, died in his sleep early this morning (December 5,…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-05 03:15</div>
+    </div>
+  </div>
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>独立记者 Newsletter <span class="en-label">Independent Journalists</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261206-international-spain-youth-squatting/" target="_blank">走進「鸚鵡巢」：六個佔屋青年、六隻狗與六十位移民的家</a></div>
+      <div class="entry-summary">他們沒有房子，但他們有家。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-05 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261206-mainland-a-nightlife-worker-diary-chapter-three/" target="_blank">夜場日記：搖擺、穿梭、逃離，於兩個世界之間</a></div>
+      <div class="entry-summary">在經年累月形成的大環境面前，一個外人的到來不會打破任何刻板印象，但通過這些碰撞、摩擦，整個環境的輪廓在我的眼裏逐漸清晰起來。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-05 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/photo-barcelona-experimental-photo-festival-2026" target="_blank">劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節</a></div>
+      <div class="entry-summary">拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-05 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261205-international-jensen-huang-bambi-at-the-hearing/" target="_blank">圍攻黃仁勳：聽證會上的小鹿斑比說服了誰？</a></div>
+      <div class="entry-summary">「必須追查到底」的動力已經形成，所以就連特朗普此刻都有點拿不定主意──至少，他知道已經很難要求同黨議員手下留情。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261205-culture-1-in-8-billion-who-writes-a-life/" target="_blank">《80億分之1》：統計數據能講好一個人的一生嗎？</a></div>
+      <div class="entry-summary">AI大大降低了構建複雜系統的成本，但代碼能夠迅速生成，並不意味着代碼背後的社會認識也得到了深入的思考。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/saturday-features-long-game-quest-for-civic-energy-in-taiwan-sports-culture" target="_blank">陳子軒／等待運動場上的公民力量──更超越勝負、更開放參與的「洋流」</a></div>
+      <div class="entry-summary">所有熱愛運動的台灣人，無不渴望台灣的運動空間有如選舉造勢晚會般的能量，但卻不該只想到透過商品化與娛樂化來達成。我更期待的是，那些聚集在運動場域中的人們，是有能力、有權力共同形塑台灣運動文化樣態的公民；即便是職業運動，也該為公民開啟大門。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-04 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/the-fragment-exchange-second-note-zh-hans/" target="_blank">黑盒观测报告 #02: 有些新闻，我正因为在意才不敢点开</a></div>
+      <div class="entry-summary">有些事情不是不在意，而是不知道，知道以后可以怎么办。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 14:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/the-fragment-exchange-second-note/" target="_blank">黑盒觀測報告 #02: 有些新聞，我正因為在意才不敢點開</a></div>
+      <div class="entry-summary">有些事情不是不在意，而是不知道，知道以後可以怎麼辦。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 14:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-weekly/" target="_blank">這一週，不漏讀：黃仁勳國會作證</a></div>
+      <div class="entry-summary">今天是星期五，12月4日，歡迎來端周報。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 11:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-whatsnew-hongkong-abby-choi-murder-case/" target="_blank">香港蔡天鳳案：陪審團裁定前夫家三被告謀殺罪成，判囚終身</a></div>
+      <div class="entry-summary">暫委法官祁彥輝形容，案件令到四名小朋友失去媽媽，一個家庭極度悲痛，整個香港陷入震驚。冀判決給予蔡家人某程度的安慰。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 10:57</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-initium-audio-international-jensen-huang-as-napoleon-bonaparte/" target="_blank">辭職十一天後復職，誰讓黃仁勳重返輝達？｜端聞 Podcast</a></div>
+      <div class="entry-summary">黃仁勳在被流放短短11天後華麗回歸，但輝達要面對的問題還在後頭。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 09:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-whatsnew-taiwan-election-aftermath-legislative-by-election-recount/" target="_blank">台灣選舉延長賽：兩縣驗票、立委補選，牽動國會與鄭麗文去留｜Whatsnew</a></div>
+      <div class="entry-summary">立委席次補選被視為2028總統立委大選的前哨戰，更有可能關係到國民黨主席鄭麗文的去留問題。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-04 03:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-everyone-is-sick-wang-fuk-court-fire-trauma-and-remembrance/" target="_blank">災難與精神醫學：從宏福苑大火的精神創傷與悼念說起</a></div>
+      <div class="entry-summary">創傷可在輔導室與門診傾訴，走入公共空間卻是需管理的風險；張力之下，治療如何避免成為「治療式治理」？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-03 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-hongkong-wang-fuk-court-fire-report-explainer/" target="_blank">宏福苑大火報告：能解決建築界積弊？自律文化消失？消防巡查如何轉變？</a></div>
+      <div class="entry-summary">調查報告是刮骨療毒，還是小修小補？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-03 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-whatsnew-jensen-huang-nvidia-congress-hearing/" target="_blank">黃仁勳閉門聽證會快讀：兩黨同批不適任，追查方向卻分歧｜Whatsnew</a></div>
+      <div class="entry-summary">「我們一而再三聽到的是『我不記得了』，不然就是『我不知道』。」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-03 22:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes" target="_blank">陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？</a></div>
+      <div class="entry-summary">評鑑通過、年度考核無異常的精神護理之家，接連傳出住民死亡，死者的遺書更揭露機構超收與虐待問題。這件悲劇令人不安的是監督制度的死亡。我們需要機構工作者的吹哨者制度，讓他們敢說、說了有用，否則很難保證下一個悲劇不會發生。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-03 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261203-whatsnew-hongkong-october-trial-summary/" target="_blank">十月香港法庭：宏福報告公開、蔡天鳳案控方舉證、自媒體「爆炸頭」創辦人被捕後獲釋</a></div>
+      <div class="entry-summary">特首任命區諾德為終院海外非常任法官；高院原訟庭法官李運騰獲委任為上訴庭法官；元朗區議員施駿興就非法性交罪求情。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-03 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261203-mainland-ten-years-of-hallyu-ban-and-film-control/" target="_blank">一道十年間「從未實施過」的限韓令，要解除了嗎？</a></div>
+      <div class="entry-summary">限韓令啟動後的這十年裏，中國院線僅公映過一部韓國電影。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-02 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-chen-po-liang-20-years-100-caps" target="_blank">徐有辰／百場長征20年：陳柏良的里程碑，映照出台灣足球的荒蕪</a></div>
+      <div class="entry-summary">全球上億足球人口，至今完成國際賽100場的球員，也僅有703位。費時20年又8個月，「台灣隊長」陳柏良在2026年11月完成這項里程碑，多少血汗換來的榮譽背後，卻是台灣足球史的艱辛和殘破。我們還要繼續這樣對待下一位可能達成紀錄者嗎？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-01 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-teng-chi-chang-view" target="_blank">張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</a></div>
+      <div class="entry-summary">台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-nojima-tsuyoshi-view" target="_blank">野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</a></div>
+      <div class="entry-summary">一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-yi-ting-wang-view" target="_blank">王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</a></div>
+      <div class="entry-summary">成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/data-reporter-2026-local-elections-result-charts" target="_blank">18張圖表，帶你看2026九合一大選關鍵結果</a></div>
+      <div class="entry-summary">你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-chung-pei-pien-view" target="_blank">卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察</a></div>
+      <div class="entry-summary">本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-ogasawara-yoshiyuki-view" target="_blank">小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</a></div>
+      <div class="entry-summary">日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-11-28 16:00</div>
+    </div>
+  </div>
+
+  <div class="section col-highlight">
+    <div class="section-header">
+      <h2>🔥 重点议题 <span class="en-label">Consumer · Society · Culture · AI</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377022/falling-office-and-shop-vacancies-signal-improving-hong-kong-economy-paul-chan-says" target="_blank">Falling office and shop vacancies signal improving Hong Kong economy, Paul Chan says</a></div>
+      <div class="entry-summary">Falling vacancy rates for prime offices and street shops in major retail districts over recent months point to an improving business environment and economy in Hong Kong, the finance chief has said. Financial Secretary…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 10:39</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3377005/more-checks-union-related-leave-planned-after-skiving-civil-servants-exposed" target="_blank">More checks on union-related leave planned after skiving civil servants exposed</a></div>
+      <div class="entry-summary">Hong Kong’s hygiene authorities will tighten checks on union leave after 13 hawker control officers were arrested for allegedly using the time off to dine out and run personal errands. Albert Yuen Yuk-kin, the director…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 05:41</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/opinion/hong-kong-opinion/article/3376734/true-test-kai-tak-sports-park-whether-it-serves-regular-hongkongers" target="_blank">True test of Kai Tak Sports Park is whether it serves regular Hongkongers</a></div>
+      <div class="entry-summary">Few cities can say they built a world-class stage and filled it within a season. Hong Kong can. Kai Tak Sports Park drew more than seven million visitors in its first year; in its first 18 months, it hosted more than…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-06 01:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261206-international-spain-youth-squatting/" target="_blank">走進「鸚鵡巢」：六個佔屋青年、六隻狗與六十位移民的家</a></div>
+      <div class="entry-summary">他們沒有房子，但他們有家。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-05 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1" target="_blank">Anthropic and OpenAI systems vulnerable to Chinese state hackers</a></div>
+      <div class="entry-summary">Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-04 21:53</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html" target="_blank">Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies</a></div>
+      <div class="entry-summary">Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-04 20:22</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/0fca7faa-b0d4-4afc-9845-19e839b67b90?syn-25a6b1a6=1" target="_blank">Whisky buyers seek out rare drams in Asia and US</a></div>
+      <div class="entry-summary">After a fall in prices over the past few years, there are signs demand is recovering for scarce ultra-premium bottles</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-04 01:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261204-everyone-is-sick-wang-fuk-court-fire-trauma-and-remembrance/" target="_blank">災難與精神醫學：從宏福苑大火的精神創傷與悼念說起</a></div>
+      <div class="entry-summary">創傷可在輔導室與門診傾訴，走入公共空間卻是需管理的風險；張力之下，治療如何避免成為「治療式治理」？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-03 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-the-abuse-scandal-of-psychiatric-care-homes" target="_blank">陳正芬／求救訊息只能藏鞋底，精神護理之家虐死案後：如何建立機構工作者的吹哨者制度？</a></div>
+      <div class="entry-summary">評鑑通過、年度考核無異常的精神護理之家，接連傳出住民死亡，死者的遺書更揭露機構超收與虐待問題。這件悲劇令人不安的是監督制度的死亡。我們需要機構工作者的吹哨者制度，讓他們敢說、說了有用，否則很難保證下一個悲劇不會發生。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-03 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/12/03/chinas-obsession-with-celebrity-beauty-may-have-gone-too-far" target="_blank">China’s obsession with celebrity beauty may have gone too far</a></div>
+      <div class="entry-summary">It has created a demand for the unvarnished truth</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-12-03 10:03</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1" target="_blank">Chinese robots miss Humanoids Summit, Jensen grilled</a></div>
+      <div class="entry-summary">The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-03 07:53</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&amp;at_campaign=rss" target="_blank">&#x27;Bossy CEOs&#x27; and time travel: China cracks down on microdrama tropes as industry booms</a></div>
+      <div class="entry-summary">Authorities say they have already removed half a million microdramas deemed crass or formulaic.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-12-03 07:15</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&amp;at_campaign=rss" target="_blank">Chinese cuisine gains Unesco cultural heritage status</a></div>
+      <div class="entry-summary">Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China&#x27;s submission.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-12-02 08:23</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews" target="_blank">Kim Jong Un Rolls Into Beijing With More Leverage Than Ever</a></div>
+      <div class="entry-summary">Xi Jinping, fresh off a summit with Trump and Putin, welcomes the North Korean leader with fanfare.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-12-01 14:06</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank">As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table</a></div>
+      <div class="entry-summary">Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Rest of World</span>2026-11-30 11:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team" target="_blank">Shanghai’s boss is purged from Xi Jinping’s top team</a></div>
+      <div class="entry-summary">Chen Jining is the latest in a string of high-profile removals</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-11-24 18:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&amp;at_campaign=rss" target="_blank">What Jensen Huang&#x27;s return teaches China&#x27;s Xi about Trump</a></div>
+      <div class="entry-summary">Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-11-24 07:26</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0swa0x6Ym0xMUozcmg1NUFmQzBwY3dIV3hCX3FDZHJ1c1VMYjdDTzFJQVFaRTJSZ0J4UXh3dGRqcXFBWW1NMUFmbWVLa0lrSUtkWXk2QzZ2LTN4VTNCR3B4bi03SGRraGc2RmJaT0FDMVZKM1ZJeFdJeHEtTUMyQm0zMDR4bDYzMHZ2eDRR?oc=5" target="_blank">Iron Ore Falls as China Pollution Curbs Fuel Demand Worries - The China-Global South Project</a></div>
+      <div class="entry-summary">Iron Ore Falls as China Pollution Curbs Fuel Demand Worries The China-Global South Project</div>
+      <div class="entry-meta"><span class="entry-source-tag">China Global South Project</span>2026-11-09 08:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/11/01/hit-podcasts-reveal-the-angst-of-chinas-youth" target="_blank">Hit podcasts reveal the angst of China’s youth</a></div>
+      <div class="entry-summary">The government is getting twitchy about their growing popularity</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-11-01 10:35</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.sixthtone.com/news/1019355/China Tightens Short Drama Rules, Removing Thousands of Videos" target="_blank">China Tightens Short Drama Rules, Removing Thousands of Videos</a></div>
+      <div class="entry-summary">The National Radio and Television Administration said it had already taken down hundreds of thousands of videos and tens of millions of comments this year.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Sixth Tone</span></div>
+    </div>
+  </div>
+  </div>
+  <div class="footer">
+    本文件由脚本自动生成 · 内容来自各媒体 RSS · 仅供参考
+  </div>
+</div>
+<script>
+(function(){
+  var inp = document.getElementById('search-input');
+  if (!inp) return;
+  inp.addEventListener('input', function() {
+    var q = this.value.trim().toLowerCase();
+    document.querySelectorAll('.entry').forEach(function(e) {
+      var match = !q || e.textContent.toLowerCase().indexOf(q) !== -1;
+      e.classList.toggle('search-hidden', !match);
+    });
+    document.querySelectorAll('.section').forEach(function(s) {
+      var visible = s.querySelectorAll('.entry:not(.search-hidden)').length;
+      s.classList.toggle('search-all-hidden', q.length > 0 && visible === 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
