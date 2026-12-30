@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Intelligence Digest · 2026-12-31</title>
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Georgia", "Times New Roman", "宋体", serif;
+  background: #ffffff;
+  color: #121212;
+  line-height: 1.6;
+}
+.page-wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+.masthead {
+  text-align: center;
+  padding: 1.4rem 0 0;
+  margin-bottom: 2rem;
+}
+.masthead-rules {
+  border-top: 3px solid #121212;
+  border-bottom: 1px solid #121212;
+  padding: 1rem 0 0.8rem;
+}
+.masthead h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-family: "Georgia", serif;
+  line-height: 1.15;
+}
+.masthead .nav {
+  margin-top: 0.65rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6f6f6f;
+}
+.masthead .nav a {
+  color: #6f6f6f;
+  text-decoration: none;
+  margin: 0 0.7rem;
+}
+.masthead .nav a:hover { color: #121212; }
+.masthead .nav .active { color: #121212; font-weight: 700; margin: 0 0.7rem; }
+.masthead .nav .sep { color: #ccc; }
+.masthead .meta {
+  font-size: 0.68rem;
+  color: #6f6f6f;
+  margin-top: 0.55rem;
+  padding-bottom: 0.6rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.masthead-bottom-rule { border-top: 1px solid #121212; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  align-items: start;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+.columns > div {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  padding: 0 2rem;
+  border-right: 1px solid #e2e2e2;
+}
+.columns > div:first-child { padding-left: 0; }
+.columns > div:last-child { border-right: none; padding-right: 0; }
+@media (max-width: 960px) {
+  .columns { grid-template-columns: repeat(2, 1fr); }
+  .columns > div:nth-child(2) { border-right: none; padding-right: 0; }
+  .columns > div:nth-child(3) { padding-left: 0; border-right: none; border-top: 1px solid #e2e2e2; padding-top: 1.5rem; margin-top: 0.5rem; }
+}
+@media (max-width: 600px) {
+  .columns { grid-template-columns: 1fr; }
+  .columns > div { border-right: none; padding: 0; border-top: 1px solid #e2e2e2; padding-top: 1.2rem; margin-top: 0.5rem; }
+  .columns > div:first-child { border-top: none; padding-top: 0; margin-top: 0; }
+}
+.section { margin-bottom: 2.5rem; }
+.section-header {
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid #121212;
+}
+.section-header h2 {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #121212;
+}
+.section-header .en-label {
+  display: inline;
+  font-size: 0.62rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #999;
+  font-weight: 400;
+  margin-left: 0.4rem;
+}
+.col-highlight .section-header { border-bottom-color: #d0021b; }
+.col-highlight .section-header h2 { color: #d0021b; }
+.entry { border-bottom: 1px solid #e2e2e2; padding: 0.85rem 0; }
+.entry:last-child { border-bottom: none; }
+.entry-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #121212;
+  margin-bottom: 0.2rem;
+  font-family: "Georgia", serif;
+  line-height: 1.35;
+}
+.entry-title a { color: inherit; text-decoration: none; }
+.entry-title a:hover { text-decoration: underline; }
+.entry-summary {
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 1.6;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin-top: 0.2rem;
+}
+.entry-meta {
+  font-size: 0.67rem;
+  color: #6f6f6f;
+  margin-top: 0.35rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.entry-source-tag {
+  font-weight: 700;
+  color: #6f6f6f;
+  margin-right: 0.3rem;
+}
+.entry-source-tag::after { content: " ·"; font-weight: 400; }
+.no-articles {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+  padding: 0.5rem 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.footer {
+  text-align: center;
+  font-size: 0.67rem;
+  color: #bbb;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.search-bar {
+  padding: 0.7rem 0 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid #e2e2e2;
+  margin-bottom: 0.5rem;
+}
+.search-bar input {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.45rem 1rem;
+  font-size: 0.82rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  outline: none;
+  color: #121212;
+}
+.search-bar input:focus { border-color: #121212; }
+.entry.search-hidden { display: none; }
+.section.search-all-hidden { display: none; }
+
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="masthead">
+    <div class="masthead-rules">
+      <h1>China Intelligence Digest</h1>
+      <div class="nav">
+        <span class="active">China</span>
+        <span class="sep">/</span>
+        <a href="/china-digest/dprk/">North Korea</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/russia/">Russia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/sea/">Southeast Asia</a>
+        <span class="sep">/</span>
+        <a href="/china-digest/global-south/">Global South</a>
+      </div>
+      <div class="meta">2026-12-31 &nbsp;·&nbsp; Auto-generated</div>
+    </div>
+    <div class="masthead-bottom-rule"></div>
+  </div>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search articles…" autocomplete="off">
+  </div>
+  <div class="columns">
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>外媒报道 <span class="en-label">International Press</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html" target="_blank">Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex</a></div>
+      <div class="entry-summary">The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-30 17:40</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1" target="_blank">China advanced options to assault Taiwan, says Pentagon</a></div>
+      <div class="entry-summary">Report warns PLA made strides towards modernising its military and bolstering ability to take island by force</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-30 15:16</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/12/30/china-has-a-snitch-problem" target="_blank">China has a snitch problem</a></div>
+      <div class="entry-summary">The government wants informers, but worries that some overdo it</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-12-30 13:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1" target="_blank">Trump tracker: the latest data on US tariffs, trade and economy</a></div>
+      <div class="entry-summary">Follow the latest impact of tariffs amid the president’s ongoing trade war</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-30 13:50</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929" target="_blank">Pentagon says China has advanced its military capabilities as Taiwan concerns grow</a></div>
+      <div class="entry-summary">An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025</div>
+      <div class="entry-meta"><span class="entry-source-tag">ABC News</span>2026-12-30 13:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3379852/hong-kong-student-hostel-complaints-soar-10-fold-alert-raised-over-law-loophole" target="_blank">Hong Kong student hostel complaints soar tenfold as alert raised over law loophole</a></div>
+      <div class="entry-summary">Complaints about student hostels in Hong Kong have risen more than tenfold in the first 11 months of this year compared with 2023, the South China Morning Post has learned, with a lawmaker warning that a legal grey area…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 13:20</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379850/helicopter-rescue-not-demand-free-service-hong-kong-warns-after-post" target="_blank">Helicopter rescue ‘not an on-demand, free service’, Hong Kong warns after post</a></div>
+      <div class="entry-summary">Hong Kong authorities have warned that emergency helicopter rescues are “not an on-demand, free service” after a viral post on the mainland Chinese social media platform Rednote advised hikers with sprained ankles to…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 13:10</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3379837/cross-dresser-who-took-selfies-womens-changing-room-gets-4-weeks-loitering" target="_blank">Cross-dresser who took selfies in women’s changing room gets 4 weeks for loitering</a></div>
+      <div class="entry-summary">A Hong Kong court has sentenced a 26-year-old clerk to four weeks behind bars for loitering after he was found cross-dressing as a maid inside a women’s changing room at a private clubhouse earlier this year. Kwun Tong…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 11:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams" target="_blank">Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams</a></div>
+      <div class="entry-summary">Leaders of Myanmar and Hong Kong have exchanged views on issues of mutual concern, with the city’s leader saying the two sides could step up law enforcement cooperation to combat cross-boundary fraud. Myanmar President…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 10:53</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008" target="_blank">‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment</a></div>
+      <div class="entry-summary">The release of “Dune: Part Three” appears to be going ahead in China after preview screenings were canceled following comments by the film’s costume designer about the Dalai Lama.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NBC News</span>2026-12-30 10:28</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379823/hong-kong-new-years-eve-guide-fireworks-drones-roads-and-travel" target="_blank">In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel</a></div>
+      <div class="entry-summary">Following a year’s hiatus, Hong Kong will ring in the new year with a big bang on Thursday night. The celebrations will coincide with a fresh cold front drifting across the South China coast overnight from December 31…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 10:05</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill" target="_blank">Cathay Pacific flight to Sapporo diverted to Taipei after passenger falls ill</a></div>
+      <div class="entry-summary">A Cathay Pacific flight from Hong Kong to Sapporo, Japan, was diverted to Taipei on Wednesday after a passenger felt unwell on board. Flight CX584 landed safely at Taipei Taoyuan International Airport at 12.32pm, where…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 09:51</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3379814/ex-kindergarten-head-charged-over-hk50000-orders-cousins-company" target="_blank">Ex-kindergarten head charged over HK$50,000 in orders from cousin’s company</a></div>
+      <div class="entry-summary">A former principal of a Hong Kong kindergarten has been charged with fraud after allegedly concealing a conflict of interest and misleading staff into making online purchases worth about HK$50,000 (US$6,410) through a…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 09:04</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/health-environment/article/3379794/did-year-higher-fees-and-new-drug-regulator-help-hong-kong-patients" target="_blank">Did a year of higher fees and a new drug regulator help Hong Kong patients?</a></div>
+      <div class="entry-summary">It has been a busy year for Hong Kong’s healthcare sector, with a string of initiatives ranging from a fees and charges reform at public hospitals and the creation of the city’s own drug regulator to the launch of the…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 09:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379807/hong-kong-rolls-out-new-visa-non-locals-attend-full-time-training-courses" target="_blank">Hong Kong rolls out new visa for non-locals to attend full-time training courses</a></div>
+      <div class="entry-summary">Hong Kong will roll out a new visa for non-locals to attend full-time training courses lasting less than a year, with industries such as aviation set to benefit from increased admissions. The Security Bureau announced…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 08:22</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379800/working-holiday-visas-italy-open-young-hongkongers-january-1" target="_blank">Working holiday visas for Italy open to young Hongkongers from January 1</a></div>
+      <div class="entry-summary">Young Hongkongers can apply for working holiday visas to Italy from January 1, more than seven years after the two sides signed the deal, the government has announced. The reciprocal scheme offers 500 places a year to…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 07:52</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme" target="_blank">Spanish tennis pro Cristina Bucsa moves to Hong Kong under talent scheme</a></div>
+      <div class="entry-summary">Spanish tennis player Cristina Bucsa has become the latest athlete to move to Hong Kong under a local talent immigration scheme. According to a video posted on the Immigration Department’s Instagram page on Wednesday,…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 05:32</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379773/lawmaker-distances-himself-fatal-landslide-site-owner-over-shared-firm-address" target="_blank">Hong Kong urged to use drones to inspect country park enclaves after fatal landslide</a></div>
+      <div class="entry-summary">Calls are growing for Hong Kong authorities to use drones and other technology to inspect country park enclaves after a fatal landslide at a site linked to unauthorised slope work. The calls came as lawmaker Johnny Ng…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 05:14</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1" target="_blank">How China’s illicit Nvidia chip trade intersects with its AI industry</a></div>
+      <div class="entry-summary">Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-30 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html" target="_blank">China&#x27;s stock market is headed for its worst year since 2022. Here’s what to expect in 2027</a></div>
+      <div class="entry-summary">Chinese stocks are headed for their worst year since 2022 despite the country&#x27;s emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.</div>
+      <div class="entry-meta"><span class="entry-source-tag">CNBC</span>2026-12-30 04:51</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal" target="_blank">Wallem, Global Ports joint venture wins 10-year Kai Tak Cruise Terminal contract</a></div>
+      <div class="entry-summary">Hong Kong has awarded a 10-year contract to run Kai Tak Cruise Terminal to a joint venture between a global port operator and a maritime services heavyweight, setting stricter performance targets for the consortium when…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 04:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/transport/article/3379768/hong-kong-prepares-peak-number-inbound-travellers-sunday" target="_blank">Hong Kong prepares for peak number of inbound travellers on Sunday</a></div>
+      <div class="entry-summary">The number of travellers entering Hong Kong is expected to peak on Sunday afternoon and evening, local authorities have warned as they bolster transport arrangements for people preparing to ring in the new year. An…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 04:42</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called" target="_blank">University student, 28, arrested over Kowloon Tong MTR bomb hoax</a></div>
+      <div class="entry-summary">A university student has been arrested on suspicion of making a bomb hoax in Hong Kong, after a suitcase containing two large lithium batteries shut parts of Kowloon Tong MTR station for about three hours. According to…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 04:35</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c?syn-25a6b1a6=1" target="_blank">China warns Mongolia over 11-year-old’s elevation as Buddhist leader</a></div>
+      <div class="entry-summary">American-born child was recognised by Dalai Lama in 2023 as 10th reincarnation in Tibetan spiritual tradition</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-30 04:32</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379762/lives-hong-kong-lost-2026" target="_blank">The lives Hong Kong lost in 2026</a></div>
+      <div class="entry-summary">From political heavyweights and outspoken advocates to famous artists, Hong Kong lost more than a dozen well-known figures in 2026. Whether they shaped the city’s institutions, challenged its conventions or defined its…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 04:13</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china" target="_blank">From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China</a></div>
+      <div class="entry-summary">Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing. 1. Tung Chee-hwa’s rise to first Hong Kong chief executive and elder…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 03:20</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/education/article/3379744/fake-hong-kong-university-exam-papers-being-sold-online-1500-yuan" target="_blank">Online sellers peddle fake exam papers for universities in Hong Kong for 1,500 yuan</a></div>
+      <div class="entry-summary">Online sellers claiming to offer examination papers of several Hong Kong universities for 1,500 yuan (US$220) were peddling fakes, a South China Morning Post investigation has found, with some academic institutions…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 02:17</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/presented/news/hong-kong/topics/future-ecopreneur-programme/article/3379564/hong-kong-youth-turn-technology-climate-solutions-communities-need-them-most" target="_blank">Hong Kong youth turn technology into climate solutions for the communities that need them most</a></div>
+      <div class="entry-summary">[The content of this article has been produced by our advertising partner.] The Future Ecopreneur Programme asked non-profits what climate change means for the people they serve, then challenged young teams to build…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 02:12</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html" target="_blank">U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders</a></div>
+      <div class="entry-summary">The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-30 01:13</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators" target="_blank">Meet Hong Kong’s next-gen green innovators</a></div>
+      <div class="entry-summary">[The content of this article has been produced by our advertising partner.] More than 700 young people and parents have participated in the GreenTech Youth Learning Lab, an initiative organised by The Hong Kong…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 00:48</div>
+    </div>
+  </div>
+
+  <div class="section ">
+    <div class="section-header">
+      <h2>独立记者 Newsletter <span class="en-label">Independent Journalists</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261230-initium-audio-chinese-espionage-data-analysis/" target="_blank">誰是「間諜」？美國眼中的中國威脅｜端聞 Podcast</a></div>
+      <div class="entry-summary">從高校科學家、民運老將到加州市長，都曾被叫作「中國間諜」。這個標籤在美國是怎樣一步步變寬的？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-30 09:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261230-whatsnew-us-cuba-airstrikes-next-step/" target="_blank">美軍空襲古巴：特朗普與魯比奧要的是什麼？｜Whatsnew</a></div>
+      <div class="entry-summary">「古巴問題對魯比奧來說是種雙面刃。」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-30 06:30</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261230-international-the-uranium-problem-behind-china-ev-boom/" target="_blank">去剛果搶礦，電車狂潮和中美礦戰背後的隱秘危險——輻射和鈾</a></div>
+      <div class="entry-summary">端傳媒查閲近年發表的一系列學術論文和專利文件，發現鈾超標在中國銅鈷礦業界早已不是秘密。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-29 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261230-international-south-korean-students-remobilizing-over-chief-justices-impeachment/" target="_blank">從反戒嚴到反彈劾：南韓學生如何在「支持極右翼」的指控下，尋找屬於新一代青年的政治語言？</a></div>
+      <div class="entry-summary">兩年前反對戒嚴，如今反對彈劾。再次走上街頭的韓國學生，如何在分裂的政治中尋找屬於自己的聲音？</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-29 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261230-tech-in-numbers-ai-products-shutdown-2026/" target="_blank">數說科技：2026年，那些被淘汰的 AI 產品</a></div>
+      <div class="entry-summary">有的估值上億美元，有的坐擁百萬用戶，有的出自科技巨頭，卻都沒能撐過2026年。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-29 22:58</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/2026-local-elections-exposed-crisis-of-trust-in-polling" target="_blank">沉默的選民、失準的數字：2026九合一選舉揭開的台灣民調危機</a></div>
+      <div class="entry-summary">眾所矚目的台北市長選舉揭曉後，再度爆發民調失準的爭議。《報導者》採訪多名政治幕僚，都坦承民調愈來愈容易被操作成文宣工具。民調亂象為何發生？如何改善？當台灣繼續缺乏對民調的自律、監督機制，恐危害民主制度運作。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-29 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261229-whatsnew-malaysia-deport-over-thousand-back-to-myanmar-2/" target="_blank">馬來西亞遣返緬甸移工：走出拘留所，走向債務與徵兵陰影｜Whatsnew</a></div>
+      <div class="entry-summary">「能夠回家當然很快樂。但這不意味著回家就有希望。」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-29 11:25</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261229-whatsnew-us-trump-taiwan-chips-one-china-policy/" target="_blank">特朗普的一中政策：不滿晶片法案，為何扯到台灣「就是中國」？｜Whatsnew</a></div>
+      <div class="entry-summary">特朗普拒簽對中晶片管制法案但放行，又稱台灣「就是中國」，與美國長期只「認知」中方立場的說法不同。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-29 08:15</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261229-mainland-zhou-zijie-sorry-sir-i-recorded/" target="_blank">拍下白紙之後，與國保對話：導演周子傑的兩次紀錄</a></div>
+      <div class="entry-summary">「這些公權力的執法人員，他們內心到底在想什麼呢？」</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-28 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261229-wsj-trump-warns-chinese-attack-on-taiwan-inevitable-due-to-chip-bill/" target="_blank">【華爾街日報】川普警告稱，晶片法案將使中國進攻台灣「不可避免」</a></div>
+      <div class="entry-summary">川普稱晶片出口管制法案可能引發「第三次世界大戰」，但他將允許該法案生效成為法律。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-28 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/podcast-2026-12-29" target="_blank">為何與矮靈有約？一場攸關族群存滅、延續文化命脈的重要祭儀，走進賽夏族十年大祭現場</a></div>
+      <div class="entry-summary">今年恰逢賽夏族paSta&#x27;ay十年大祭，這集，透過祭典的現場音與&#x27;okay老師的帶領，瞭解舉辦矮靈祭背後、賽夏族與ta’ay間的約定、有哪些重要儀式與禁忌，以及為何賽夏族人堅信若不辧祭儀，將會為族群帶來滅亡？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/politicians-accepting-donations-through-livestreaming" target="_blank">民代直播收「抖內」：政治獻金還是兼職收入？跨黨派立委表態支持修法，各國怎麼管？</a></div>
+      <div class="entry-summary">台灣不分黨派許多政治人物、民意代表都有開直播收「抖內」，其收入不一定會被認定為需納管的政治獻金，平台上的匿名金流也有追溯困難與境外資金疑慮，形成監管漏洞。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261228-weekly/" target="_blank">補看週末：特朗普、晶片法案與台灣</a></div>
+      <div class="entry-summary">今天是星期一，12月28日，歡迎來端周報。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-28 12:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261228-international-death-of-an-asian-female-massage-therapist/" target="_blank">一個亞裔按摩女工的死亡：「只有在她們死了的時候才能受到關注」</a></div>
+      <div class="entry-summary">按摩女工跌入了一個暴力循環系統，它由個人的、國家的暴力澆築而成，甚至跨越文化和地域邊境。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-27 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261228-opinion-the-death-of-clint-eastwood/" target="_blank">世間已無Clint Eastwood</a></div>
+      <div class="entry-summary">當美國媒體紛紛把東木之死描繪為「最後一個好萊塢傳奇」的逝去時，他們其實在緬懷那個電影還能造大明星、造夢、造關於美國認同的時代。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-27 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/southeast-asian-seafarers-disposable-pawns-of-transnational-drug-trade" target="_blank">海上囚徒：登船前、那一夜、上銬之後</a></div>
+      <div class="entry-summary">「我希望你能明白，為什麼我會走到這個境地。尤其關於毒品的事，我沒有選擇。」船工拿出一封因案入獄同鄉寄來的信，問記者：「像這樣的情況，發生在海上，你會拒絕嗎⋯⋯」</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-27 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/seafarers-maritime-drug-smuggling-human-trafficking" target="_blank">跨海運毒案法庭攻防新面向：首例台籍船長涉人口販運、迫外籍漁工搬毒</a></div>
+      <div class="entry-summary">以往，此類案件的法庭攻防聚焦東南亞船工「是否知情」，但若毒品走私和強迫勞動的風險交織，運毒案被告和人口販運被害人身分同時成立，司法體系又該如何面對？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-27 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/golden-triangle-drug-smuggling-route-trends-southeast-asian-crew-shift" target="_blank">運毒「斷點」諜對諜：金三角毒品來台海路變化，與東南亞船工受僱軌跡</a></div>
+      <div class="entry-summary">東南亞販毒鏈不僅冒出新的製毒據點，也出現運輸路線的轉移。為何愈來愈多緬甸、印尼等外籍船工在新的運毒路線上受僱，登船前究竟又知道哪些訊息？母國仲介的話術是什麼？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-27 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/closest-to-the-drugs-foreign-crew-left-behind" target="_blank">孤海上，離毒品最近的人</a></div>
+      <div class="entry-summary">搬過麻布袋，也駕駛載有毒品的船隻，富士山一號6名印尼籍船員說，沿途不是沒有疑問，卻始終不知道袋裡裝的是什麼。《報導者》追蹤近10年跨國海上運毒事件外籍被告的歷審判決，走進法庭與東港漁工社群，追問司法如何判斷，一名船員只是有所懷疑、還是已知道貨物是毒品？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-27 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261227-hongkong-gameon-pokemon-go-10th-anniversary/" target="_blank">Pokémon GO與他們的十年：黃色的電氣鼠，永遠都只叫做比卡超</a></div>
+      <div class="entry-summary">「有些屬於我們的記憶，會一直記在心裡。」就算時代再變、官方譯名再翻新，在她與這座城市的記憶裡，那隻黃色的電氣鼠，永遠都只叫做比卡超，而不是皮卡丘。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-26 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/photo-gwangju-biennale-2026-body-and-care" target="_blank">沈柏逸／你必須改變「誰」的生活？第16屆光州雙年展，從革命到復健</a></div>
+      <div class="entry-summary">韓國1980年的光州民主化運動，讓光州雙年展長期以來與歷史與社會議題產生連結，但2026年的策展並未從政治控訴或創傷出發，而是將「改變」的宏大敘事，拉回微觀分子、肉身感受與「呼吸」一般的日常。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-26 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261226-opinion-junji-ito-live-action-series/" target="_blank">伊藤潤二真人化注定平庸？受困二次元的恐怖世界</a></div>
+      <div class="entry-summary">伊藤潤二定義了一代人對恐怖的理解，但那只屬於二次元。當觀眾在短劇世界裡可以輕而易舉重生甚至永生，當人逐漸失去對死亡的驚懼感和對異形的陌生感，伊藤潤二的恐怖世界也就不那麼可怕了。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-25 23:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261226-photo-of-the-year-2026/" target="_blank">2026年度圖片回顧：波折反覆、潮流湧動</a></div>
+      <div class="entry-summary">2026年已接近尾聲。這一年從動盪的警訊開始，生活的節奏一再中斷，情感也如過山車跌宕。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-25 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/opinion-when-forensic-evidence-enters-courtroom" target="_blank">【投書】當科學鑑定走進法庭：我們期待司法如何理解與引用科學證據？</a></div>
+      <div class="entry-summary">我相信法界皆為維護被害人或被告的人權而努力，但當科學證據無法受到正確的理解與評價，甚至因此讓優秀的鑑定人因為失望而退出或不願意加入司法鑑定時，最終受到傷害的，恐怕正是司法所欲保障的人權。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-24 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/podcast-2026-12-24" target="_blank">妥協求和的鎮長、武裝抵抗的青年，最後都成了難民⋯⋯緬甸小鎮《和平陷落》後，台灣記者的省思</a></div>
+      <div class="entry-summary">緬甸軍事政變至今近6年，記者楊智強與蘇威銘完成紀錄片《和平陷落》，拍下克倫邦雷格高如何遭戰火摧毀。近距離見證戰爭的楊智強直言「要有實力，才會有和平」，雷格高的命運，又帶給台灣哪些思考？</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-23 16:00</div>
+    </div>
+  </div>
+
+  <div class="section col-highlight">
+    <div class="section-header">
+      <h2>🔥 重点议题 <span class="en-label">Consumer · Society · Culture · AI</span></h2>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379850/helicopter-rescue-not-demand-free-service-hong-kong-warns-after-post" target="_blank">Helicopter rescue ‘not an on-demand, free service’, Hong Kong warns after post</a></div>
+      <div class="entry-summary">Hong Kong authorities have warned that emergency helicopter rescues are “not an on-demand, free service” after a viral post on the mainland Chinese social media platform Rednote advised hikers with sprained ankles to…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 13:10</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/society/article/3379823/hong-kong-new-years-eve-guide-fireworks-drones-roads-and-travel" target="_blank">In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel</a></div>
+      <div class="entry-summary">Following a year’s hiatus, Hong Kong will ring in the new year with a big bang on Thursday night. The celebrations will coincide with a fresh cold front drifting across the South China coast overnight from December 31…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 10:05</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3379814/ex-kindergarten-head-charged-over-hk50000-orders-cousins-company" target="_blank">Ex-kindergarten head charged over HK$50,000 in orders from cousin’s company</a></div>
+      <div class="entry-summary">A former principal of a Hong Kong kindergarten has been charged with fraud after allegedly concealing a conflict of interest and misleading staff into making online purchases worth about HK$50,000 (US$6,410) through a…</div>
+      <div class="entry-meta"><span class="entry-source-tag">SCMP</span>2026-12-30 09:04</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1" target="_blank">Chinese companies expand R&amp;D despite ‘involution’ crackdown</a></div>
+      <div class="entry-summary">Cleantech groups double down on research spending despite government campaign against overcapacity</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-30 00:26</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/opinion/cuba-international-law-united-nations-u-s-donald-trump-36e5869c?mod=rss_worldnews" target="_blank">Opinion | Cuba and the ‘International Law’ Fantasy</a></div>
+      <div class="entry-summary">China and Russia will do what they want no matter the U.S. bombing in Havana.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-12-29 22:48</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html" target="_blank">Trump’s Strike on Cuba Could Embolden China on Taiwan</a></div>
+      <div class="entry-summary">Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-29 16:47</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&amp;at_campaign=rss" target="_blank">How is China reacting to US strikes on Cuba?</a></div>
+      <div class="entry-summary">The Chinese Foreign Minister Wang Yi told press in Beijing &quot;we oppose any arbitrary use of force by the United States against Cuba&quot;.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-12-29 12:16</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1" target="_blank">China has a trade advantage — but not because of subsidies</a></div>
+      <div class="entry-summary">A system devoted to providing cheap labour, land and capital does not need preferential loans</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-29 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.twreporter.org/a/politicians-accepting-donations-through-livestreaming" target="_blank">民代直播收「抖內」：政治獻金還是兼職收入？跨黨派立委表態支持修法，各國怎麼管？</a></div>
+      <div class="entry-summary">台灣不分黨派許多政治人物、民意代表都有開直播收「抖內」，其收入不一定會被認定為需納管的政治獻金，平台上的匿名金流也有追溯困難與境外資金疑慮，形成監管漏洞。</div>
+      <div class="entry-meta"><span class="entry-source-tag">报道者</span>2026-12-28 16:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews" target="_blank">With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan</a></div>
+      <div class="entry-summary">Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Wall Street Journal</span>2026-12-28 12:33</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1" target="_blank">China puts brakes on infrastructure spending splurge</a></div>
+      <div class="entry-summary">Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth</div>
+      <div class="entry-meta"><span class="entry-source-tag">Financial Times</span>2026-12-28 05:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://theinitium.com/20261226-photo-of-the-year-2026/" target="_blank">2026年度圖片回顧：波折反覆、潮流湧動</a></div>
+      <div class="entry-summary">2026年已接近尾聲。這一年從動盪的警訊開始，生活的節奏一再中斷，情感也如過山車跌宕。</div>
+      <div class="entry-meta"><span class="entry-source-tag">端传媒</span>2026-12-25 22:59</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html" target="_blank">China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips</a></div>
+      <div class="entry-summary">To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.</div>
+      <div class="entry-meta"><span class="entry-source-tag">NYT</span>2026-12-25 05:01</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood" target="_blank">Everyone’s a star in China’s Hollywood</a></div>
+      <div class="entry-summary">AI is turning a film-making town into a mecca for microdrama</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-12-17 15:02</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank">Apple’s iPhone makers are fighting over talent in India</a></div>
+      <div class="entry-summary">Employees test mobile phones on an assembly line in the mobile phone plant of Rising Stars Mobile India Pvt., a unit of Foxconn Technology Co., in Sriperumbudur, Tamil Nadu, India, on Friday, July 12, 2019. Foxconn,…</div>
+      <div class="entry-meta"><span class="entry-source-tag">Rest of World</span>2026-12-14 11:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss" target="_blank">Chinese graduates are paying to secure office jobs - only to find they are being scammed</a></div>
+      <div class="entry-summary">Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.</div>
+      <div class="entry-meta"><span class="entry-source-tag">BBC</span>2026-12-09 23:05</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/12/03/chinas-obsession-with-celebrity-beauty-may-have-gone-too-far" target="_blank">China’s obsession with celebrity beauty may have gone too far</a></div>
+      <div class="entry-summary">It has created a demand for the unvarnished truth</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-12-03 10:03</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank">As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table</a></div>
+      <div class="entry-summary">Teacher giving instruction during Mahjong Night at St. Joseph Arts Society in San Francisco, CA on Wednesday October 21, 2026.</div>
+      <div class="entry-meta"><span class="entry-source-tag">Rest of World</span>2026-11-30 11:00</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team" target="_blank">Shanghai’s boss is purged from Xi Jinping’s top team</a></div>
+      <div class="entry-summary">Chen Jining is the latest in a string of high-profile removals</div>
+      <div class="entry-meta"><span class="entry-source-tag">The Economist</span>2026-11-24 18:45</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-title"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOVlRKbjRTMUxvcXg3OGx5TzZybjJSaGJmeWJGNW9vb1Q3dUNNN3l6NmFJVEhPUkltUnJlckhHbVVqYUE0QjM0MDZWSzNRRExZZF9pQ2RWRlhxYXR3YWd4eGM3MlhDZDQ5QlJlck1KSjB1dkNDQ2FfeWFiUjVSQzUtd0tvb0h6b1NXZFpPZXJOVjRKZDQ?oc=5" target="_blank">‘Basic’ Chinese Knowledge Sharing Dims Thai Rail Job Prospects - The China-Global South Project</a></div>
+      <div class="entry-summary">‘Basic’ Chinese Knowledge Sharing Dims Thai Rail Job Prospects The China-Global South Project</div>
+      <div class="entry-meta"><span class="entry-source-tag">China Global South Project</span>2026-09-18 07:00</div>
+    </div>
+  </div>
+  </div>
+  <div class="footer">
+    本文件由脚本自动生成 · 内容来自各媒体 RSS · 仅供参考
+  </div>
+</div>
+<script>
+(function(){
+  var inp = document.getElementById('search-input');
+  if (!inp) return;
+  inp.addEventListener('input', function() {
+    var q = this.value.trim().toLowerCase();
+    document.querySelectorAll('.entry').forEach(function(e) {
+      var match = !q || e.textContent.toLowerCase().indexOf(q) !== -1;
+      e.classList.toggle('search-hidden', !match);
+    });
+    document.querySelectorAll('.section').forEach(function(s) {
+      var visible = s.querySelectorAll('.entry:not(.search-hidden)').length;
+      s.classList.toggle('search-all-hidden', q.length > 0 && visible === 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
